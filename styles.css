@@ -1,0 +1,355 @@
+/* Reset & Base Styling */
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: url('Starry_night.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: white;
+}
+
+/* Navigation Menu */
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.85);
+    padding: 12px 0;
+    z-index: 1000;
+    transition: background-color 0.3s;
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 0;
+    padding: 0 10px;
+}
+
+nav ul li a {
+    display: inline-block;
+    text-decoration: none;
+    color: #f0c75e;
+    padding: 10px 16px;
+    background-color: #222;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+nav ul li a.active,
+nav ul li a:hover {
+    color: #111;
+    background-color: #f0c75e;
+    font-weight: bold;
+}
+
+/* General Sections */
+.section {
+    padding: 95px 20px;
+    text-align: center;
+    background-color: rgba(34, 34, 34, 0.78);
+}
+
+h2 {
+    color: #f0c75e;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+/* Introduction Section */
+.intro-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 100px 40px 60px;
+    background-color: rgba(0, 0, 0, 0.35);
+}
+
+.intro-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    max-width: 1100px;
+    width: 100%;
+}
+
+.owl-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.owl-image {
+    width: 100%;
+    max-width: 480px;
+    height: auto;
+    animation: fly 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes fly {
+    0% { transform: translateY(15px); }
+    100% { transform: translateY(-15px); }
+}
+
+.intro-message-box {
+    flex: 1;
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 30px;
+    border-radius: 10px;
+    color: #f0c75e;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
+    text-align: left;
+}
+
+.intro-message-box h1 {
+    font-size: 42px;
+    margin: 0 0 10px;
+}
+
+.intro-message-box p {
+    font-size: 20px;
+    margin: 0;
+    color: white;
+}
+
+/* About Section */
+.about-content {
+    max-width: 760px;
+    margin: 0 auto;
+    line-height: 1.7;
+    font-size: 17px;
+}
+
+/* Skills Section */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+    max-width: 1100px;
+    margin: 30px auto 0;
+}
+
+.skill-card {
+    background-color: rgba(18, 18, 18, 0.92);
+    border: 1px solid rgba(240, 199, 94, 0.25);
+    border-radius: 10px;
+    padding: 24px;
+    text-align: left;
+}
+
+.skill-card h3 {
+    margin: 0 0 10px;
+    color: #f0c75e;
+    font-size: 19px;
+}
+
+.skill-card p {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #e0e0e0;
+}
+
+/* Portfolio Grid Layout */
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 28px;
+    max-width: 1100px;
+    margin: 40px auto 0;
+}
+
+.portfolio-item {
+    display: flex;
+    flex-direction: column;
+    background-color: rgba(18, 18, 18, 0.92);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+    transition: transform 0.3s ease;
+}
+
+.portfolio-item:hover {
+    transform: translateY(-5px);
+}
+
+.portfolio-image {
+    width: 100%;
+    height: 240px;
+    object-fit: contain;
+    background-color: #111;
+    padding: 12px;
+}
+
+.portfolio-caption {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 20px;
+    text-align: left;
+}
+
+.portfolio-caption h3 {
+    margin: 0 0 8px;
+    color: #f0c75e;
+    font-size: 20px;
+}
+
+.portfolio-caption p {
+    margin: 0 0 16px;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #e0e0e0;
+    flex: 1;
+}
+
+.figma-link,
+.lore-btn {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #f0c75e;
+    color: #111;
+    font-weight: bold;
+    padding: 10px 18px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.figma-link {
+    align-self: flex-start;
+    padding: 8px 16px;
+}
+
+.figma-link:hover,
+.lore-btn:hover {
+    background-color: #ffd875;
+}
+
+/* Experience & Volunteering Section */
+.experience-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    max-width: 1100px;
+    margin: 30px auto 0;
+}
+
+.experience-card {
+    background-color: rgba(18, 18, 18, 0.92);
+    border-left: 4px solid #f0c75e;
+    border-radius: 8px;
+    padding: 22px;
+    text-align: left;
+}
+
+.experience-card h3 {
+    margin: 0 0 10px;
+    color: #f0c75e;
+    font-size: 18px;
+}
+
+.experience-card p {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.55;
+    color: #e0e0e0;
+}
+
+/* Worldbuilding Section */
+.worldbuilding-box {
+    max-width: 780px;
+    margin: 0 auto;
+    background-color: rgba(18, 18, 18, 0.92);
+    border-radius: 10px;
+    padding: 28px;
+    line-height: 1.65;
+    text-align: left;
+}
+
+.worldbuilding-box p {
+    margin: 0 0 16px;
+    color: #e6e6e6;
+}
+
+.lore-details {
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 1px solid rgba(240, 199, 94, 0.3);
+}
+
+.lore-details ul {
+    margin: 0;
+    padding-left: 20px;
+    color: #f5f5f5;
+}
+
+.lore-details li {
+    margin-bottom: 8px;
+}
+
+/* Contact Section */
+.contact-links {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.contact-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: #f0c75e;
+    font-weight: bold;
+}
+
+.contact-image {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+
+.contact-card:hover .contact-image {
+    transform: scale(1.1);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .intro-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .intro-message-box {
+        text-align: center;
+    }
+
+    .owl-image {
+        max-width: 300px;
+    }
+
+    h2 {
+        font-size: 28px;
+    }
+}
